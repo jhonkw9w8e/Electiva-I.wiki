@@ -1,4 +1,4 @@
-[Requisitos No Funcionales](https://miro.com/app/board/uXjVIYNLS2Y=/e)4. Requisitos No Funcionales
+[Requisitos No Funcionales](https://miro.com/app/board/uXjVIYNLS2Y=/e)
 Requisitos No Funcionales
 1. Eficiencia de Desempeño
 Rendimiento
